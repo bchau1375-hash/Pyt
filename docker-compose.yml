@@ -1,0 +1,12 @@
+services:
+  api-service:
+    build: ./api
+    ports:
+      - "5000:5000"
+    depends_on:
+      - worker-service
+
+  worker-service:
+    build: ./worker
+    ports:
+      - "5001:5001"
