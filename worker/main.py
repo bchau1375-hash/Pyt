@@ -10,7 +10,7 @@ def get_temperature():
         "location": "Saigon",
         "temperature": temp,
         "unit": "Celsius",
-        "status": "Sunny" if temp > 30 else "Cloudy"
+        "status": "Sunny" if temp > 31 else "Cloudy"
     }
 
 if __name__ == "__main__":
