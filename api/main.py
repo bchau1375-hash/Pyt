@@ -13,7 +13,7 @@ def check_weather():
         st = data['status']
         loc = data['location']
         
-        return f"Dự báo thời tiết tại {loc}: {tp}°C. Trạng thái: {st}."
+        return f"Dự báo thời tiết ở {loc}: {tp}°C. Trạng thái: {st}."
     except:
         return "Lỗi"
 
