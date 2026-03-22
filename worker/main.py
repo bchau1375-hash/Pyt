@@ -7,7 +7,7 @@ app = Flask(__name__)
 def get_temperature():
     temp = round(random.uniform(25.0, 35.0), 1) 
     return {
-        "location": "Hanoi",
+        "location": "Saigon",
         "temperature": temp,
         "unit": "Celsius",
         "status": "Sunny" if temp > 30 else "Cloudy"
